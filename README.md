@@ -1,6 +1,6 @@
 # Skill Smith
 
-**An AI agent that learns to pack boxes with a robot arm, and keeps a change to itself only if a test shows it helps.**
+**A self-improving harness for an AI agent: it changes its own notes, rules and tools, and keeps only what a test shows helps.**
 
 ![Side by side in simulation: the first version damages all three items, the improved version packs all three safely](docs/media/packing.gif)
 
